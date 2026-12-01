@@ -40,7 +40,7 @@ To be sent by email for the 20/02/2023.
 
 ### 3. Stochastic dynamic programming (02/12/26) 9:00 - 12:30
 (St Martin : Accès 21 - Etage 2 - Salle 20)
-[slides](../files/teaching/MPRO/MPRO-4.pdf)
+[slides, part a](../files/teaching/MPRO/MPRO-3a.pdf) [slides, part b](../files/teaching/MPRO/MPRO-3b.pdf)
 * Dynamic Programming principle and extensions
 * Bellman operators, the linear-quadratic and convex cases
 * SDDP algorithm for convex case
