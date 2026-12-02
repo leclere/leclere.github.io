@@ -39,7 +39,7 @@ To be sent by email for the 20/02/2023.
 * Bounds and heuristics: Model Predictive Control, (Repeated) Two-stage approximation
 
 ### 3. Stochastic dynamic programming (02/12/26) 9:00 - 12:30
-(St Martin : Accès 21 - Etage 2 - Salle 20)
+(St Martin : Accès 21 - Etage 1 - Salle 20)
 [slides, part a](../files/teaching/MPRO/MPRO-3a.pdf) [slides, part b](../files/teaching/MPRO/MPRO-3b.pdf)
 * Dynamic Programming principle and extensions
 * Bellman operators, the linear-quadratic and convex cases
