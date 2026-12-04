@@ -47,11 +47,11 @@ To be sent by email for the 20/02/2023.
 
 ### 4. Robust Optimization principles (09/12/26) 9:00 - 12:30
 (St Martin : Accès 17 - Etage 1 - Salle 04)
-[slides](../files/teaching/MPRO/MPRO-2.pdf)
-* Robust optimization principles
-* Solving methodologies
-* The linear case
+[slides, part a](../files/teaching/MPRO/MPRO-4a.pdf) [slides, part b](../files/teaching/MPRO/MPRO-4b.pdf)
+* Robust optimization principles, robust linear programming
 * Probabilistic guarantees
+* The adaptive robust problem, solving the exact problem
+* Affine decision rules and finite adaptability
 
 ### 5. Numerical methods for robust optimization (16/12/26) 9:00 - 12:30
 (Conté : Accès 30 - Sous-sol - Salle 21)
