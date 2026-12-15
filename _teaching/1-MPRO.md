@@ -56,6 +56,7 @@ To be sent by email for the 20/02/2023.
 ### 5. Risk measures (16/12/26) 9:00 - 12:30
 (Conté : Accès 30 - Sous-sol - Salle 21)
 [slides](../files/teaching/MPRO/MPRO-5a.pdf)
+[revision exercises](../files/teaching/MPRO/Revision-2026-MPRO.pdf) [answers](../files/teaching/MPRO/Revision-2026-MPRO-answers.pdf)
 * Coherent risk measures, average value at risk
 * Risk in constraints: chance and average-value-at-risk constraints
 * Risk-averse two-stage problems: modelling and solving
