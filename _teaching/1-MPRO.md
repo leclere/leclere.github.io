@@ -53,12 +53,13 @@ To be sent by email for the 20/02/2023.
 * The adaptive robust problem, solving the exact problem
 * Affine decision rules and finite adaptability
 
-### 5. Numerical methods for robust optimization (16/12/26) 9:00 - 12:30
+### 5. Risk measures (16/12/26) 9:00 - 12:30
 (Conté : Accès 30 - Sous-sol - Salle 21)
-[slides](../files/teaching/MPRO/MPRO-5.pdf)
-[slides Risk-measures](../files/teaching/MPRO/risk_measures.pdf)
-* Recourse model: affine decision rules, K-adaptability
-* Risk measures
+[slides](../files/teaching/MPRO/MPRO-5a.pdf)
+* Coherent risk measures, average value at risk
+* Risk in constraints: chance and average-value-at-risk constraints
+* Risk-averse two-stage problems: modelling and solving
+* Multistage problems: time consistency, nested risk measures, risk-averse SDDP
 
 
 ### 6. Exam (06/01/27) 9:00 - 12:00
