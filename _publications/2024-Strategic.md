@@ -1,6 +1,6 @@
 ---
 title: "Strategic behavior of risk-averse agents under stochastic market clearing"
-authors: 'A. Philpott, V. Leclère'
+authors: 'V. Leclère, A. Philpott'
 collection: publications
 category: published
 permalink: /publication/2024-Strategic

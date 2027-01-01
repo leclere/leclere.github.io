@@ -25,7 +25,7 @@ numerical verification*, and is organized in five parts:
 ## Documents
 
 - [Course textbook (English)](../files/teaching/1A-opti/poly/Optim1A-poly-en.pdf) - contains the exercises and their solutions
-- [Production planning homework](../files/teaching/1A-opti/homework/production_planning_homework.pdf) - can be done in small groups, with the help of LLMs, but it will be evaluated individually and without LLM on October 20th
+- [Production planning homework (2026)](../files/teaching/1A-opti/homework/production_planning_homework.pdf) - done in small groups, with the help of LLMs, and evaluated individually without LLM
 
 ## Timeline
 
@@ -55,4 +55,5 @@ numerical verification*, and is organized in five parts:
 
 ## Exams
 
+- 2026: [exam (in French)](../files/teaching/1A-opti/exam/2026-exam.pdf)
 - 2025: [exam](../files/teaching/1A-opti/exam/2025-exam.pdf) - [resit](../files/teaching/1A-opti/exam/2025-rattrapage.pdf)

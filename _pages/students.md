@@ -29,10 +29,10 @@ PhD Students
   * Ecole des Ponts and IPP's funding
   * In collaboration with Stéphane Gaubert
 
-* **Vitor Luiz Pinto de Pina Fereira** (2022 - ...)
-  * In partnership with TotalEnergies
-
 ### Former
+
+* **Vitor Luiz Pinto de Pina Fereira** (2022 - 2025)
+  * In partnership with TotalEnergies
 
 * **Zoé Fornier** (2022 - 2025)
   * In partnership with Metron Energy

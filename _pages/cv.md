@@ -30,7 +30,7 @@ Education
 
 Work experience
 ======
-* 2016 - now: Researcher (Hab.), IPEF, at Ecole des Ponts
+* 2016 - now: Researcher (Hab.) and professor, IPEF, at Ecole des Ponts
 
 * 2014 - 2015: Post-Doctorate in Operations Research, Berkeley
   * *Robust Sketching*, with Laurent El Ghaoui
@@ -90,7 +90,7 @@ Conference and workshop organization
 
 Service and leadership
 ======
-* Member of [COSP](https://stoprog.org/cosp-members), the Committee on Stochastic Programming of the Mathematical Programming Society (2023-...)
+* Member of [COSP](https://www.stoprog.org/about), the Committee on Stochastic Programming of the Mathematical Programming Society (2023-...)
 * [SMAI](http://smai.emath.fr/spip.php?article2&lang=fr) Vice President for industrial relations (2023-2026)
 * Co-directing the transversal axis [Decision and Robust Optimization](http://gdrro.lip6.fr/?q=node/240) of the CNRS research group on operations research (2023-...)
 * [SMAI-MODE](http://smai.emath.fr/spip.php?article338&lang=fr) elected member of the steering committee (2018-2024)

@@ -16,7 +16,6 @@ Some news:
 
 <!-- - We have an open [2 years post-doc opportunity](https://cermics-lab.enpc.fr/cauchy-fellowship/). Please reach out if you are interested! -->
 - We organized [ICSP XVII 28/07-01/08/2025](https://www.icsp2025.org/) at Ecole des Ponts
-- I am VP to relationship with industry of [SMAI](http://smai.emath.fr/)
 - I defended my [Habilitation à Diriger des Recherches](https://leclere.github.io/files/hdr.pdf) in april 2023
 
 Some recommended seminars:
@@ -27,7 +26,7 @@ Some recommended seminars:
 
 Some recommended mailing lists:
 - [GdR ROD](http://gdrro.lip6.fr/?q=node/24), very active list of french operation research society. 
-- [Stoprog](https://stoprog.org/mailman/listinfo/stoprog), stochastic programming society mailing list (worldwide)
+- [Stoprog](https://www.stoprog.org/about), stochastic programming society mailing list (worldwide)
 - [EWGSO](https://www.mii.lt/ewgso/index.php?page,members.en), European working group on stochastic optimization
 - [Lettre SMAI-MODE](http://smai.emath.fr/spip.php?article343&lang=fr), once a month, focused on optimization
 - [Lettre SMAI](http://smai.emath.fr/base/adhesions_web/) every week, send new conferences info

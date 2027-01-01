@@ -4,7 +4,7 @@ collection: teaching
 type: "Undergraduate course"
 permalink: /teaching/Optim2A
 venue: "Ecole des Ponts, 2A"
-date: 2025-09-01
+date: 2026-02-13
 location: "ENPC, France"
 lesson: 1
 show_answers: true
@@ -27,11 +27,13 @@ The course is in four parts:
 
 ### DM
 
+- DM 2026: [without answers](../files/teaching/2A-opti/DS-DM/DM1-2026.pdf) - [with answers](../files/teaching/2A-opti/DS-DM/DM1-2026-corr.pdf)
 - DM 2024: [without answers](../files/teaching/2A-opti/DS-DM/DM1-2024.pdf) - [with answers](../files/teaching/2A-opti/DS-DM/DM1-2024-corr.pdf)
 - DM 2022: [without answers](../files/teaching/2A-opti/DS-DM/DM1-2022.pdf) - [with answers](../files/teaching/2A-opti/DS-DM/DM1-2022-corr.pdf)
 
 ### DS
 
+- DS 2026: [without answers](../files/teaching/2A-opti/DS-DM/pdf-not-answered/2026-exam.pdf) - [with answers](../files/teaching/2A-opti/DS-DM/pdf-answered/2026-exam.pdf)
 - DS 2025: [without answers](../files/teaching/2A-opti/DS-DM/pdf-not-answered/2025-exam.pdf) - [with answers](../files/teaching/2A-opti/DS-DM/pdf-answered/2025-exam.pdf)
 - DS 2024: [without answers](../files/teaching/2A-opti/DS-DM/pdf-not-answered/2024-exam.pdf) - [with answers](../files/teaching/2A-opti/DS-DM/pdf-answered/2024-exam.pdf)
 - DS 2023: [without answers](../files/teaching/2A-opti/DS-DM/pdf-not-answered/2023-exam.pdf) - [with answers](../files/teaching/2A-opti/DS-DM/pdf-answered/2023-exam.pdf)
